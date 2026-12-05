@@ -14,6 +14,7 @@ This is a Spring Boot and Kotlin Rest API that saves, retrieves and deletes note
 - Kotlin
 - Spring Boot
 - MongoDB
+- Gradle
 
 ## Author
 
